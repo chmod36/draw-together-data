@@ -1662,7 +1662,7 @@
     "neon"
    ],
    "level": 2,
-   "featured": false,
+   "featured": true,
    "step_count": 11,
    "steps": [
     {
@@ -2702,7 +2702,7 @@
     "plant"
    ],
    "level": 3,
-   "featured": false,
+   "featured": true,
    "step_count": 18,
    "steps": [
     {
@@ -2807,7 +2807,7 @@
     "beginner"
    ],
    "level": 1,
-   "featured": false,
+   "featured": true,
    "step_count": 9,
    "steps": [
     {
@@ -3659,7 +3659,7 @@
     "xmas"
    ],
    "level": 2,
-   "featured": false,
+   "featured": true,
    "step_count": 12,
    "steps": [
     {
@@ -5511,7 +5511,7 @@
     "christmas"
    ],
    "level": 3,
-   "featured": false,
+   "featured": true,
    "step_count": 14,
    "steps": [
     {
@@ -8015,7 +8015,7 @@
     "mash-up-pals"
    ],
    "level": 3,
-   "featured": false,
+   "featured": true,
    "step_count": 13,
    "steps": [
     {
@@ -8514,7 +8514,7 @@
     "animal"
    ],
    "level": 5,
-   "featured": false,
+   "featured": true,
    "step_count": 28,
    "steps": [
     {
@@ -12206,7 +12206,7 @@
     "anime"
    ],
    "level": 5,
-   "featured": false,
+   "featured": true,
    "step_count": 31,
    "steps": [
     {
@@ -14458,7 +14458,7 @@
     "halloween"
    ],
    "level": 5,
-   "featured": false,
+   "featured": true,
    "step_count": 33,
    "steps": [
     {
@@ -16570,7 +16570,7 @@
     "cartoon"
    ],
    "level": 5,
-   "featured": false,
+   "featured": true,
    "step_count": 30,
    "steps": [
     {
@@ -17392,7 +17392,7 @@
     "character"
    ],
    "level": 5,
-   "featured": false,
+   "featured": true,
    "step_count": 35,
    "steps": [
     {
@@ -26604,7 +26604,7 @@
     "kpop-demon-hunters"
    ],
    "level": 5,
-   "featured": false,
+   "featured": true,
    "step_count": 30,
    "steps": [
     {
@@ -27138,7 +27138,7 @@
     "world-cup"
    ],
    "level": 1,
-   "featured": false,
+   "featured": true,
    "step_count": 22,
    "steps": [
     {
